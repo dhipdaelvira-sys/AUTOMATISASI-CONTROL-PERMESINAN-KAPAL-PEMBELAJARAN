@@ -1,0 +1,2 @@
+# AUTOMATISASI-CONTROL-PERMESINAN-KAPAL-PEMBELAJARAN
+MARINE AUTOMATIC CONTROL LEARNING Belajar Sistem Kontrol Otomatis Permesinan Kapal dari Dasar hingga Penerapan.
